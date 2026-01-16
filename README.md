@@ -1,0 +1,2 @@
+# Damage-brutal
+800
